@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Контакти · Delphi</title>
+<meta name="description" content="Як зв'язатися з дельфінарієм Delphi перед візитом.">
+<link rel="icon" type="image/png" sizes="16x16" href="favicons/favicon-16x16.png">
+<link rel="icon" href="favicon.ico" sizes="any">
+<meta name="msapplication-TileColor" content="#ffffff">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="kontakty">
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="index.html" aria-label="Delphi, на головну"><b>DELPHI</b><span>дельфінарій</span></a>
+    <nav aria-label="Основна навігація">
+      <a href="index.html">Головна</a>
+      <a href="afisha.html">Афіша</a>
+      <a href="programs.html">Програми</a>
+      <a href="prices.html">Ціни</a>
+      <a href="contacts.html" aria-current="page">Контакти</a>
+    </nav>
+    <div class="bar-r">
+      <button class="theme" id="themeBtn" aria-label="Змінити тему" title="Змінити тему"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/></svg></button>
+      <button class="btn hide-sm" data-open="ticket">Купити квиток</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section>
+  <div class="wrap pagehead">
+    <p class="eyebrow">Delphi / Контакти</p>
+    <h1>Контакти</h1>
+    <p class="lead">Напишіть нам, щоб уточнити деталі перед візитом.</p>
+  </div>
+  <div class="band"><div class="wrap sec contact">
+    <div class="mailbox">
+      <p class="eyebrow">Електронна пошта</p>
+      <span class="addr" id="mailText">delphi.info@gmail.com</span>
+      <p>Для запитань про квитки, попередній запис і групові візити.</p>
+      <div class="actions">
+        <a class="btn" href="mailto:delphi.info@gmail.com">Написати нам</a>
+        <button class="btn ghost" id="copyMail">Скопіювати адресу</button>
+      </div>
+    </div>
+    <div class="info">
+      <h3>Перед візитом</h3>
+      <dl>
+        <dt>Адреса та телефон</dt><dd>Уточніть у дельфінарії електронною поштою.</dd>
+        <dt>Графік роботи</dt><dd>Години роботи уточнюйте перед візитом.</dd>
+      </dl>
+    </div>
+  </div></div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid f-rich">
+      <div><a class="logo" href="index.html"><b>DELPHI</b><span>Дельфінарій для всієї родини</span></a></div>
+      <div><h4>Контакти</h4><ul><li><a href="contacts.html">Адреса і телефон</a></li><li><a href="mailto:delphi.info@gmail.com">delphi.info@gmail.com</a></li></ul></div>
+      <div><h4>Інформація</h4><ul><li><a href="contacts.html">Графік роботи</a></li></ul></div>
+    </div>
+    <div class="fgrid f-simple">
+      <div><a class="logo" href="index.html"><b>DELPHI</b><span>Дельфінарій для всієї родини</span></a></div>
+      <div class="fmid"><a href="mailto:delphi.info@gmail.com">delphi.info@gmail.com</a></div>
+      <div class="fend">До зустрічі біля моря</div>
+    </div>
+    <div class="copy"><span>© 2026 DELPHI</span></div>
+  </div>
+</footer>
+
+<div class="ov" id="ov" hidden>
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle"></div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

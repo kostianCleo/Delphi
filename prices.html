@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ціни · Delphi</title>
+<meta name="description" content="Вартість шоу та умови запису на інші програми Delphi.">
+<link rel="icon" type="image/png" sizes="16x16" href="favicons/favicon-16x16.png">
+<link rel="icon" href="favicon.ico" sizes="any">
+<meta name="msapplication-TileColor" content="#ffffff">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="tsiny">
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="index.html" aria-label="Delphi, на головну"><b>DELPHI</b><span>дельфінарій</span></a>
+    <nav aria-label="Основна навігація">
+      <a href="index.html">Головна</a>
+      <a href="afisha.html">Афіша</a>
+      <a href="programs.html">Програми</a>
+      <a href="prices.html" aria-current="page">Ціни</a>
+      <a href="contacts.html">Контакти</a>
+    </nav>
+    <div class="bar-r">
+      <button class="theme" id="themeBtn" aria-label="Змінити тему" title="Змінити тему"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/></svg></button>
+      <button class="btn hide-sm" data-open="ticket">Купити квиток</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section>
+  <div class="wrap pagehead">
+    <p class="eyebrow">Delphi / Ціни</p>
+    <h1>Ціни</h1>
+    <p class="lead">Вартість шоу та умови запису на інші програми.</p>
+  </div>
+  <div class="band"><div class="wrap sec">
+    <div class="scroll"><table class="tbl">
+      <thead><tr><th>Програма</th><th>Вартість / умови</th><th>Як долучитися</th></tr></thead>
+      <tbody>
+        <tr><td>Шоу з дельфінами</td><td>від 250 грн</td><td><button class="btn ghost sm" data-open="ticket">Обрати сеанс</button></td></tr>
+        <tr><td>Плавання з дельфінами</td><td>попередній запис</td><td><a class="btn ghost sm" href="contacts.html">Контакти</a></td></tr>
+        <tr><td>Дитячі свята і групи</td><td>за запитом</td><td><a class="btn ghost sm" href="contacts.html">Контакти</a></td></tr>
+      </tbody>
+    </table></div>
+    <p class="note">Ціну плавання та групових візитів уточнюйте під час запису.</p>
+  </div></div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid f-rich">
+      <div><a class="logo" href="index.html"><b>DELPHI</b><span>Дельфінарій для всієї родини</span></a></div>
+      <div><h4>Контакти</h4><ul><li><a href="contacts.html">Адреса і телефон</a></li><li><a href="mailto:delphi.info@gmail.com">delphi.info@gmail.com</a></li></ul></div>
+      <div><h4>Інформація</h4><ul><li><a href="contacts.html">Графік роботи</a></li></ul></div>
+    </div>
+    <div class="fgrid f-simple">
+      <div><a class="logo" href="index.html"><b>DELPHI</b><span>Дельфінарій для всієї родини</span></a></div>
+      <div class="fmid"><a href="mailto:delphi.info@gmail.com">delphi.info@gmail.com</a></div>
+      <div class="fend">До зустрічі біля моря</div>
+    </div>
+    <div class="copy"><span>© 2026 DELPHI</span></div>
+  </div>
+</footer>
+
+<div class="ov" id="ov" hidden>
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle"></div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

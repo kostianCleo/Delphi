@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Delphi дельфінарій</title>
+<meta name="description" content="Шоу з дельфінами для всієї родини: сеанси, програми, ціни та онлайн-заявка на квиток.">
+<link rel="icon" type="image/png" sizes="16x16" href="favicons/favicon-16x16.png">
+<link rel="icon" href="favicon.ico" sizes="any">
+<meta name="msapplication-TileColor" content="#ffffff">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="index.html" aria-label="Delphi, на головну"><b>DELPHI</b><span>дельфінарій</span></a>
+    <nav aria-label="Основна навігація">
+      <a href="index.html" aria-current="page">Головна</a>
+      <a href="afisha.html">Афіша</a>
+      <a href="programs.html">Програми</a>
+      <a href="prices.html">Ціни</a>
+      <a href="contacts.html">Контакти</a>
+    </nav>
+    <div class="bar-r">
+      <button class="theme" id="themeBtn" aria-label="Змінити тему" title="Змінити тему"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/></svg></button>
+      <button class="btn hide-sm" data-open="ticket">Купити квиток</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section>
+  <div class="wrap hero">
+    <div>
+      <p class="eyebrow">Дельфінарій для всієї родини</p>
+      <h1>Шоу з дельфінами</h1>
+      <p class="lead">Обери сеанс і купи квиток онлайн.</p>
+      <button class="btn" data-open="ticket">Обрати сеанс</button>
+    </div>
+    <div>
+      <div class="photo hero-ph"><img src="images/hero.jpg" alt="Дельфін під водою" width="1240" height="992"></div>
+      <div class="cap"><span>Дельфін під водою · ілюстративне фото</span></div>
+    </div>
+  </div>
+
+  <div class="band"><div class="wrap sec split">
+    <div>
+      <p class="eyebrow">Афіша</p>
+      <h2 style="margin-top:8px;font-size:clamp(30px,4vw,42px)">Найближчі сеанси</h2>
+      <p class="lead" style="margin-top:12px;font-size:13px">Оберіть зручний час для зустрічі з дельфінами.</p>
+    </div>
+    <div class="sessions">
+      <div class="sess"><time>12:00</time><span class="t">Шоу з дельфінами</span><span class="m">Квитки доступні</span><button class="link" data-open="ticket" data-time="12:00">Купити ↗</button></div>
+      <div class="sess"><time>15:00</time><span class="t">Шоу з дельфінами</span><span class="m">Квитки доступні</span><button class="link" data-open="ticket" data-time="15:00">Купити ↗</button></div>
+      <div class="sess"><time>18:00</time><span class="t">Шоу з дельфінами</span><span class="m">Квитки доступні</span><button class="link" data-open="ticket" data-time="18:00">Купити ↗</button></div>
+    </div>
+  </div></div>
+
+  <div class="wrap sec">
+    <div class="head">
+      <div><p class="eyebrow">Програми</p><h2>Програми та ціни</h2></div>
+      <p class="lead" style="font-size:13px">Оберіть свій спосіб познайомитися з морськими друзями.</p>
+    </div>
+    <div class="progs min">
+      <article class="prog"><span class="nr">01</span><h3>Шоу з дельфінами</h3><p>Яскрава програма для дітей і дорослих.</p>
+        <div class="row"><b>від 250 грн</b><button class="link" data-open="prog-show">Детальніше ↗</button></div></article>
+      <article class="prog"><span class="nr">02</span><h3>Плавання з дельфінами</h3><p>Незабутня зустріч у супроводі тренера.</p>
+        <div class="row"><b>попередній запис</b><button class="link" data-open="prog-swim">Детальніше ↗</button></div></article>
+      <article class="prog"><span class="nr">03</span><h3>Дитячі свята і групи</h3><p>Особливі моменти для великих компаній.</p>
+        <div class="row"><b>за запитом</b><button class="link" data-open="prog-party">Детальніше ↗</button></div></article>
+    </div>
+  </div>
+
+  <div class="band" style="border-bottom:0"><div class="wrap sec">
+    <div class="head">
+      <div><p class="eyebrow">Спільнота</p><h2>Галерея та відгуки</h2></div>
+      <p class="lead" style="font-size:13px">Моменти, якими хочеться поділитися.</p>
+    </div>
+    <div class="gal">
+      <div class="tile-wrap">
+        <button class="tile" data-open="photo" aria-label="Відкрити фото"><img src="images/gallery.jpg" alt="Фото дельфіна"><span class="tag">Фото</span></button>
+        <button class="link" data-open="photo">Переглянути фото ↗</button>
+      </div>
+      <div class="tile-wrap">
+        <button class="tile" data-open="video" aria-label="Відкрити відео"><img src="images/hero.jpg" alt="Відео з дельфінами" style="object-position:30% 50%"><span class="tag">Відео</span><span class="play"></span></button>
+        <button class="link" data-open="video">Дивитися відео ↗</button>
+      </div>
+      <div class="reviews">
+        <p class="eyebrow">Відгуки</p>
+        <h3>Враження наших відвідувачів</h3>
+        <button class="link" data-open="reviews">Читати відгуки ↗</button>
+      </div>
+    </div>
+  </div></div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid f-rich">
+      <div><a class="logo" href="index.html"><b>DELPHI</b><span>Дельфінарій для всієї родини</span></a></div>
+      <div><h4>Контакти</h4><ul><li><a href="contacts.html">Адреса і телефон</a></li><li><a href="mailto:delphi.info@gmail.com">delphi.info@gmail.com</a></li></ul></div>
+      <div><h4>Інформація</h4><ul><li><a href="contacts.html">Графік роботи</a></li></ul></div>
+    </div>
+    <div class="fgrid f-simple">
+      <div><a class="logo" href="index.html"><b>DELPHI</b><span>Дельфінарій для всієї родини</span></a></div>
+      <div class="fmid"><a href="mailto:delphi.info@gmail.com">delphi.info@gmail.com</a></div>
+      <div class="fend">До зустрічі біля моря</div>
+    </div>
+    <div class="copy"><span>© 2026 DELPHI</span></div>
+  </div>
+</footer>
+
+<div class="ov" id="ov" hidden>
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle"></div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
